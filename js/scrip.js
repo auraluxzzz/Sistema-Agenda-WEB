@@ -1,0 +1,5 @@
+// Script para el login
+document.getElementById('loginForm')?.addEventListener('submit', function(e) {
+    e.preventDefault();
+    window.location.href = '../html/contactos.html';
+});

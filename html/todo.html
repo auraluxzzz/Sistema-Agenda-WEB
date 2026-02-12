@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List - Agenda Web</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>Agenda Web</h2>
+        <ul class="nav-links">
+            <li><a href="../html/contactos.html">Contactos</a></li>
+            <li><a href="../html/favoritos.html">Favoritos</a></li>
+            <li><a href="../html/todo.html" class="active">ToDo List</a></li>
+            <li><a href="../html/perfil.html">Perfil</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="header-section">
+            <h1>Lista de Tareas</h1>
+        </div>
+
+        <div class="todo-form">
+            <input type="text" id="taskInput" placeholder="Nueva tarea..." name="taskInput" aria-label="Descripción de la tarea">
+            <select id="prioritySelect" name="prioritySelect" aria-label="Seleccionar prioridad de la tarea">
+                <option value="1">Alta prioridad</option>
+                <option value="2" selected>Media prioridad</option>
+                <option value="3">Baja prioridad</option>
+            </select>
+            <button type="button" onclick="addTask()" class="btn-primary">Agregar</button>
+        </div>
+
+        <div id="tasksList" class="tasks-list"></div>
+    </div>
+
+    <script src="../js/todo.js"></script>
+</body>
+</html>
